@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نموذج صفحة هبوط — حمدي عمران</title>
+<style>
+:root{--navy:#0f172a;--teal:#38bdb2;--soft:#cbd5e1;--white:#fff;--ink:#1f2937}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI","Tahoma",Arial,sans-serif;background:var(--navy);color:var(--white);line-height:1.8}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid rgba(255,255,255,.08);position:sticky;top:0;background:rgba(15,23,42,.95);backdrop-filter:blur(6px)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.brand{font-weight:700;font-size:20px}
+.brand span{color:var(--teal)}
+.nav a{color:var(--soft);text-decoration:none;margin-inline-start:18px;font-size:15px}
+.nav a:hover{color:var(--white)}
+.hero{padding:72px 0 56px;text-align:center}
+.hero h1{font-size:38px;line-height:1.35;margin-bottom:16px}
+.hero p{color:var(--soft);font-size:18px;max-width:640px;margin:0 auto 28px}
+.btn{display:inline-block;background:var(--teal);color:#05201d;font-weight:700;padding:14px 28px;border-radius:10px;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--white);border:1px solid var(--teal);margin-inline-start:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;padding:24px 0 56px}
+.card{background:#16213a;border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:22px}
+.card h3{color:var(--teal);font-size:19px;margin-bottom:8px}
+.card p{color:var(--soft);font-size:15px}
+section.light{background:#f8fafc;color:var(--ink);padding:56px 0}
+section.light h2{font-size:28px;margin-bottom:12px}
+section.light p.lead{color:#475569;margin-bottom:26px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.step{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:18px}
+.step b{display:block;color:var(--teal);margin-bottom:6px}
+form{display:grid;gap:12px;max-width:520px}
+input,textarea{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:10px;font:inherit}
+button{background:var(--navy);color:#fff;border:0;padding:13px;border-radius:10px;font:inherit;font-weight:700;cursor:pointer}
+footer{padding:26px 0;text-align:center;color:var(--soft);font-size:14px}
+.note{background:#0b2233;border:1px dashed var(--teal);border-radius:10px;padding:12px;color:var(--soft);font-size:14px;margin-top:24px}
+@media(max-width:600px){.hero h1{font-size:27px}.hero p{font-size:16px}.nav a{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="brand">الرواد <span>للاستشارات</span></div>
+  <nav><a href="#services">خدماتنا</a><a href="#how">طريقة العمل</a><a href="#contact">تواصل</a></nav>
+</div></header>
+
+<div class="wrap hero">
+  <h1>نساعد شركتك تنمو بخطة واضحة وأرقام حقيقية</h1>
+  <p>استشارات تشغيل وتسويق للشركات الصغيرة والمتوسطة، من تحليل الوضع الحالي لحد خطة تنفيذ شهرية مع متابعة النتائج.</p>
+  <a class="btn" href="#contact">اطلب استشارة</a>
+  <a class="btn ghost" href="#services">اعرف الخدمات</a>
+</div>
+
+<div class="wrap grid" id="services">
+  <div class="card"><h3>تحليل الوضع الحالي</h3><p>مراجعة أرقامك ومصادر دخلك وتكاليفك، وتقرير بأهم 5 نقاط توقف النمو.</p></div>
+  <div class="card"><h3>خطة تسويق شهرية</h3><p>قنوات مناسبة لميزانيتك، ومحتوى جاهز للنشر، ومؤشرات تقيس عليها النتيجة.</p></div>
+  <div class="card"><h3>متابعة تنفيذ</h3><p>اجتماع أسبوعي قصير لمتابعة الأرقام وتعديل الخطة على أساس النتائج.</p></div>
+</div>
+
+<section class="light"><div class="wrap">
+  <h2>طريقة العمل</h2>
+  <p class="lead">ثلاث خطوات واضحة من أول مكالمة لحد أول تقرير نتائج.</p>
+  <div class="steps" id="how">
+    <div class="step"><b>1. مكالمة تعريفية</b>نفهم نشاطك وأهدافك وميزانيتك في 30 دقيقة.</div>
+    <div class="step"><b>2. خطة مكتوبة</b>تستلم خطة فيها المهام والتوقيت والمؤشرات قبل البدء.</div>
+    <div class="step"><b>3. تنفيذ ومتابعة</b>تنفيذ معك خطوة بخطوة مع تقرير شهري بالأرقام.</div>
+  </div>
+  <div class="note">هذه صفحة نموذج من تصميمي لتوضيح شكل صفحة الهبوط: تصميم متوافق مع الموبايل، أقسام واضحة، ونموذج تواصل. المحتوى تجريبي.</div>
+</div></section>
+
+<section class="light" style="padding-top:0"><div class="wrap" id="contact">
+  <h2>تواصل معنا</h2>
+  <p class="lead">اكتب بياناتك وهنرد عليك في أقرب وقت.</p>
+  <form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block';">
+    <input type="text" placeholder="الاسم" required>
+    <input type="email" placeholder="البريد الإلكتروني" required>
+    <textarea rows="4" placeholder="اكتب استفسارك"></textarea>
+    <button type="submit">إرسال</button>
+    <div class="ok" style="display:none;color:#0f766e;font-weight:700">تم الإرسال (نموذج تجريبي)</div>
+  </form>
+</div></section>
+
+<footer>نموذج صفحة هبوط — تصميم حمدي عمران</footer>
+</body>
+</html>
